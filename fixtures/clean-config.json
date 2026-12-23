@@ -1,0 +1,13 @@
+{
+  "name": "active-multichain-config",
+  "networks": [
+    { "name": "base", "chainId": 8453, "rpcUrl": "https://mainnet.base.org" },
+    { "name": "arbitrum", "chainId": 42161, "rpcUrl": "https://arb1.arbitrum.io/rpc" }
+  ],
+  "subgraphs": [
+    "https://gateway.thegraph.com/api/subgraphs/id/EXAMPLE_ACTIVE_ID"
+  ],
+  "automation": {
+    "provider": "safe-multisig-cron"
+  }
+}
