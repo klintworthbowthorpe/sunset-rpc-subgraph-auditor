@@ -1,0 +1,14 @@
+{
+  "name": "sunset-rpc-subgraph-auditor",
+  "version": "0.1.0",
+  "description": "Zero-dependency auditor detecting retired EVM chains/RPCs, dead The Graph endpoints, and legacy OpenZeppelin Defender references.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node scripts/validate.mjs",
+    "audit": "node src/audit.mjs"
+  }
+}
