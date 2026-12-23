@@ -1,0 +1,17 @@
+{
+  "name": "legacy-multichain-config",
+  "networks": [
+    { "name": "polygon-zkevm", "chainId": 1101, "rpcUrl": "https://zkevm-rpc.com" },
+    { "name": "goerli", "chainId": 5, "rpcUrl": "https://goerli.infura.io/v3/demo" }
+  ],
+  "subgraphs": [
+    "https://api.thegraph.com/subgraphs/name/example/legacy-vault"
+  ],
+  "dependencies": {
+    "@openzeppelin/defender-sdk": "^1.12.0",
+    "defender-relay-client": "^1.46.0"
+  },
+  "automation": {
+    "endpoint": "https://api.defender.openzeppelin.com/actions"
+  }
+}
