@@ -1,0 +1,28 @@
+{
+  "updatedAt": "2026-12-23",
+  "retiredChains": [
+    { "chainId": 1101, "name": "Polygon zkEVM Mainnet Beta", "status": "shutdown", "replacement": "Remove network config and link L1 Claims portal https://ui.agglayer.dev/ (EOA claims open until 2027-12-31)." },
+    { "chainId": 1442, "name": "Polygon zkEVM Testnet (Goerli)", "status": "retired", "replacement": "Remove legacy zkEVM Goerli testnet entry." },
+    { "chainId": 2442, "name": "Polygon zkEVM Cardona Testnet", "status": "deprecated", "replacement": "Remove deprecated Cardona testnet or migrate CI to an active testnet (e.g. Base Sepolia 84532)." },
+    { "chainId": 5, "name": "Ethereum Goerli Testnet", "status": "retired", "replacement": "Migrate to Ethereum Sepolia (11155111) or Holesky (17000)." },
+    { "chainId": 80001, "name": "Polygon Mumbai Testnet", "status": "retired", "replacement": "Migrate to Polygon Amoy (80002)." }
+  ],
+  "retiredRpcSubstrings": [
+    { "match": "zkevm-rpc.com", "label": "Polygon zkEVM RPC", "replacement": "Remove dead RPC; link https://ui.agglayer.dev/ for L1 claims." },
+    { "match": "rpc.ankr.com/polygon_zkevm", "label": "Ankr Polygon zkEVM RPC", "replacement": "Remove dead Polygon zkEVM RPC endpoint." },
+    { "match": "rpc.cardona.zkevm-rpc.com", "label": "Polygon zkEVM Cardona RPC", "replacement": "Replace with an active testnet RPC (e.g. Sepolia / Base Sepolia)." },
+    { "match": "goerli.infura.io", "label": "Goerli Infura RPC", "replacement": "Switch to sepolia.infura.io or active RPC provider." },
+    { "match": "polygon-mumbai", "label": "Polygon Mumbai RPC", "replacement": "Switch to polygon-amoy endpoint." }
+  ],
+  "deadSubgraphPatterns": [
+    { "match": "api.thegraph.com/subgraphs/name/", "label": "The Graph Hosted Service endpoint", "replacement": "Migrate to The Graph decentralized Gateway or remove dead constant." },
+    { "match": "api.studio.thegraph.com/query/00000", "label": "Retired/placeholder Studio subgraph endpoint", "replacement": "Replace with active production Gateway URL or prune unused constant." },
+    { "match": "thegraph.com/hosted-service", "label": "Legacy Hosted Service URL", "replacement": "Update URL to The Graph Explorer / Gateway." }
+  ],
+  "legacyAutomationRefs": [
+    { "match": "@openzeppelin/defender-sdk", "label": "OpenZeppelin Defender SDK", "replacement": "Migrate to Gelato, Chainlink Automation, or self-hosted cron + Safe multisig." },
+    { "match": "defender-relay-client", "label": "Legacy defender-relay-client package", "replacement": "Replace with modern relayer / Gelato Relay / Safe execution flow." },
+    { "match": "defender-autotask-client", "label": "Legacy defender-autotask-client package", "replacement": "Replace with Gelato Web3 Functions, Chainlink Automation, or GitHub Actions + Safe." },
+    { "match": "api.defender.openzeppelin.com", "label": "Defender API endpoint", "replacement": "Remove hardcoded Defender endpoint after migrating keepers/relayers." }
+  ]
+}
